@@ -6,7 +6,7 @@ Aplicación Electron que abre DOCX, XLSX, CSV, ODS, PPTX y ODP locales en Word, 
 
 Desde un clon limpio, instala las herramientas de compilación (`curl`, `unzip`, `dpkg-dev`) y ejecuta `./packaging/bootstrap.sh` seguido de `./packaging/build-deb.sh`. El bootstrap descarga las versiones fijadas de Electron y rclone y comprueba sus sumas SHA-256.
 
-El paquete amd64 está en `dist/office-web_1.0.0_amd64.deb`. Se puede instalar con doble clic o con:
+Descarga el instalador amd64 desde la [release v1.0.0](https://github.com/FelipeDanielH/office-web/releases/tag/v1.0.0). Si lo has compilado, estará en `dist/office-web_1.0.0_amd64.deb`. Instala el paquete descargado con doble clic o, desde esta carpeta, con el siguiente comando.
 
 ```sh
 sudo apt install ./dist/office-web_1.0.0_amd64.deb
@@ -33,7 +33,7 @@ El lanzador «OneDrive web» abre directamente https://onedrive.live.com/my para
 
 ## Prueba
 
-1. Abre `Prueba Word local.docx`, `Prueba Excel local.xlsx` o `Prueba PowerPoint local.pptx` con doble clic. Ejecuta `./install.sh` para registrar las tres asociaciones si hace falta.
+1. Usa un documento DOCX, un XLSX o un PPTX propio de prueba. Los ejemplos de esta sección usan los nombres `Prueba Word local.docx`, `Prueba Excel local.xlsx` y `Prueba PowerPoint local.pptx`. Los documentos de prueba se excluyen de Git. Ejecuta `./install.sh` para registrar las asociaciones si trabajas desde el código fuente.
 2. En el primer uso, inicia sesión y autoriza OneDrive dentro de Electron. La app continúa automáticamente hacia el editor correspondiente. Si Microsoft solicita acceso otra vez al abrir Word, usa la misma cuenta.
 3. Edita el archivo y espera a que el editor indique que ha guardado los cambios.
 4. En unos segundos, el título de la ventana indicará «DOCX/XLSX/PPTX local actualizado». Puedes comprobar el contenido desde una terminal.
