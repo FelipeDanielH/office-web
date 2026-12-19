@@ -1,0 +1,12 @@
+.runtime/
+.state/
+.venv/
+dist/
+.package-build.*/
+*.docx
+*.xlsx
+*.pptx
+*.csv
+*.ods
+*.odp
+__pycache__/
